@@ -25,5 +25,9 @@ A working Kali Linux lab on my own computer, ready for Linux practice and future
 
 ![Kali commands practice](screenshots/kali-lab-commands.png)
 
+
+
 ## Portfolio
 https://abdur-rehman-khalil.github.io/
+
+![Kali SOC commands practice](screenshots/kali-lab-soc-commands.png)
